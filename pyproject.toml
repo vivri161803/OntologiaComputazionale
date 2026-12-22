@@ -99,7 +99,7 @@ dependencies = [
     "typing-extensions==4.15.0",
     "typing-inspection==0.4.2",
     "umap-learn>=0.5.11",
-    "urllib3==2.6.3",
+    "urllib3==2.8.0",
     "uuid-utils==0.14.1",
     "wcwidth==0.6.0",
     "wrapt==2.1.2",
